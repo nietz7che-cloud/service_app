@@ -249,13 +249,13 @@ class _CyberpunkContactCardState extends State<CyberpunkContactCard>
                         const ContactInfoRow(
                           icon: Icons.email_outlined,
                           label: 'EMAIL',
-                          value: 'slimanabdellaoui53@gmail.com',
+                          value: 'nietz7che@neontech.io',
                         ),
                         const SizedBox(height: 20),
                         const ContactInfoRow(
                           icon: Icons.phone_outlined,
                           label: 'PHONE',
-                          value: '+213 664 199 293',
+                          value: '+1 (555) 234-5678',
                         ),
                         const SizedBox(height: 20),
                         const ContactInfoRow(
